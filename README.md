@@ -109,6 +109,4 @@ Configuration : 1000 articles train, 1 epoch, batch size 8.
 - numpy
 - pandas
 
-## Licence
 
-MIT
